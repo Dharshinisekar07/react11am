@@ -1,0 +1,141 @@
+.luf{
+    color: red;
+}
+
+.prowrap{
+    display: flex;
+    gap: 20px;
+    flex-wrap:wrap ;
+}
+
+.cardpro{
+    width: 80%;
+    border: 1px solid black;
+    margin: 20px;
+    padding: 20px;
+}
+
+.cardpro h1{
+    font-size: 20px;
+    width: 310px;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #141414;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  padding: 20px 40px;
+}
+
+.logo {
+  height: 40px;
+  fill: #e50914;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+/* Profiles */
+.profiles {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  border: 3px solid transparent;
+  transition: border 0.2s, transform 0.2s;
+}
+
+.card:hover .avatar {
+  border-color: white;
+  transform: scale(1.06);
+}
+
+.name {
+  color: #808080;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.card:hover .name {
+  color: white;
+}
+
+/* Manage Button */
+.manage-btn {
+  background: transparent;
+  border: 1px solid #808080;
+  color: #808080;
+  padding: 10px 24px;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.manage-btn:hover {
+  color: white;
+  border-color: white;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
